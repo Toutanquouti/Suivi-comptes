@@ -55,6 +55,10 @@ L'icône *Carnet* apparaît sur ton écran d'accueil. Sur Android, un appui long
 - **Attention sur iPhone** : supprimer l'icône de l'appli efface ses données. Fais une sauvegarde avant.
 - **Export** : *Exporter en CSV* produit un tableau lisible dans Excel, Numbers ou Google Sheets.
 
+### Importer le CSV d'une autre appli de budget (Buddy, etc.)
+
+*Mon budget* → **Importer un fichier** → choisis le fichier CSV. L'appli affiche pour chaque catégorie du fichier où elle va la ranger (par exemple *Transports publics* → *Transport › Transports en commun*, *Impôts* → nouvelle catégorie *Impôts*). Change ce qui ne te convient pas, ou choisis « Ne pas importer », puis valide. Les catégories manquantes sont créées, tes choix sont retenus pour la prochaine fois, et une opération déjà présente n'est jamais importée deux fois.
+
 ### Reprendre les données de la version Claude
 
 Dans la version Claude du carnet : *Mon budget* → **Exporter en CSV**. Puis, dans l'appli : *Mon budget* → **Restaurer ou importer** → choisis ce fichier CSV.
